@@ -1,0 +1,12 @@
+1.0.1 2026-12-04
+  - inserted README H1 title matching dataset Name.
+  - normalized SourceDatasets DOI to bare identifier.
+  - added README citation section.
+  - generated factual overview section from dataset metadata.
+  - generated factual conversion section from dataset metadata.
+  - added conditional licence and ethics status section.
+  - added factual at-a-glance summary.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
+1.0.0 2026-12-04
+  - Converted zenodo:14227751 (MOVMUS-UJI, Roda-Sales et al.) 30-subject forearm surface EMG dataset (78 phase recordings across 15,823 elementary ADL trials at 1000 Hz, ~12.38 hours) into BIDS-EMG.

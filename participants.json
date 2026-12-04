@@ -1,0 +1,31 @@
+{
+  "sex": {
+    "Description": "Biological sex reported in PARTICIPANT_DATA.xlsx",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "age": {
+    "Description": "Participant age",
+    "Units": "years"
+  },
+  "hand_length_mm": {
+    "Description": "Dominant hand length (HL)",
+    "Units": "mm"
+  },
+  "forearm_length_mm": {
+    "Description": "Forearm length (FOREARM)",
+    "Units": "mm"
+  },
+  "height_cm": {
+    "Description": "Participant height (HEIGHT)",
+    "Units": "cm"
+  },
+  "both_experiments": {
+    "Description": "Indicator whether participant completed both experiment blocks (1=yes, 0=no)"
+  },
+  "recordings": {
+    "Description": "Number of BIDS EMG phase recordings"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "TaskName": "phase2",
+  "Manufacturer": "Biosemi",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": {
+    "MVCNormalization": {
+      "Description": "Amplitude normalized per participant maximum voluntary contraction in source dataset"
+    }
+  },
+  "RecordingDuration": 431.341,
+  "RecordingType": "continuous",
+  "EMGReference": "Not specified in source metadata",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Surface EMG electrodes placed on 7 anatomical forearm muscle spots per active arm (SPOT_R1..SPOT_R7), Biometrics DataLITE at 1000 Hz, amplitude normalized per participant MVC and scaled by 1e-3 V for BDF representation.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 7,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Phase B (tasks 2xx): unimanual activities of daily living with ergonomic object/height variations (7 dominant-arm forearm surface EMG channels SPOT_R1..SPOT_R7)."
+}

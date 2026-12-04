@@ -1,0 +1,8 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+SPOT_R1	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+SPOT_R2	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+SPOT_R3	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+SPOT_R4	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+SPOT_R5	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+SPOT_R6	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+SPOT_R7	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
