@@ -2,9 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MOVMUS-UJI Dataset & ERGOMOVMUS: EMG and kinematics data of the hand in activities of daily living with special interest for ergonomics",
-  "description": "The MOVMUS-UJI and ERGOMOVMUS dataset contains surface electromyography and hand kinematics recorded from 30 participants performing activities of daily living, with particular interest in ergonomics. Recordings are organized in three task phases (phase1, phase2, phase3). This deposit is a signal-identical BIDS conversion of the original Zenodo release.",
+  "description": "This dataset provides processed surface electromyography (sEMG) from the forearms of 30 healthy adults performing activities of daily living, converted to BIDS from the MOVMUS-UJI Zenodo record. It covers three phases: unimanual right-hand grasp tasks and bimanual tasks. Recordings comprise 15,823 elementary tasks, with EMG expressed as an activation envelope normalised to each participant's maximum. Hand kinematics from the source record are not included.",
+  "methods_description": "Surface EMG was recorded with a Biometrics DataLITE system at 1000 Hz using seven electrodes per forearm. Signals were band-pass filtered at 25-500 Hz, rectified, low-pass filtered at 8 Hz, Gaussian smoothed, and normalised to each participant's maximum voluntary contraction. Elementary-task segments were concatenated per participant and phase and written to BDF with one annotation per task.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Alba Roda-Sales": {
       "orcid": "0000-0002-4644-1886",
@@ -65,7 +66,9 @@
       "term": "EMG"
     },
     {
-      "term": "hand kinematics"
+      "term": "Hand",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006225"
     },
     {
       "term": "Activities of Daily Living",
@@ -73,9 +76,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000203"
     },
     {
-      "term": "Ergonomics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006804"
+      "term": "ergonomics"
+    },
+    {
+      "term": "grasping"
+    },
+    {
+      "term": "forearm muscle activation"
     }
   ],
   "related_identifiers": [
@@ -98,11 +105,6 @@
       "identifier": "https://nemar.org/dataset/nm001117",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -115,12 +117,9 @@
   ],
   "formats": [
     ".bdf",
-    ".html",
     ".json",
-    ".md",
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Data were recorded from 30 participants who gave written informed consent, under approval from the Universitat Jaume I research ethics committee. The original release was converted to BIDS with MNE-BIDS without altering the signal values.",
-  "source_hash": "96f23b001860021fa7ead9e1072bd1b9eb9d34034420e1bf32ae06cb0283f017"
+  "source_hash": "ff5eb08231a9fdcff14a38f2550993d0bdf2cadbf2d1d18ae54bb077a17bb841"
 }
