@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "MOVMUS-UJI Dataset & ERGOMOVMUS: EMG and kinematics data of the hand in activities of daily living with special interest for ergonomics",
+  "description": "The MOVMUS-UJI and ERGOMOVMUS dataset contains surface electromyography and hand kinematics recorded from 30 participants performing activities of daily living, with particular interest in ergonomics. Recordings are organized in three task phases (phase1, phase2, phase3). This deposit is a signal-identical BIDS conversion of the original Zenodo release.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Alba Roda-Sales": {
       "orcid": "0000-0002-4644-1886",
@@ -51,6 +55,29 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "hand kinematics"
+    },
+    {
+      "term": "Activities of Daily Living",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000203"
+    },
+    {
+      "term": "Ergonomics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006804"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.14227751",
@@ -78,14 +105,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "MOVMUS-UJI Dataset & ERGOMOVMUS: EMG and kinematics data of the hand in activities of daily living with special interest for ergonomics",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "1.16 GB (80 files)"
   ],
@@ -97,29 +121,6 @@
     ".tsv",
     ".yml"
   ],
-  "description": "MOVMUS-UJI and ERGOMOVMUS provide surface electromyography and hand kinematics recorded from 30 participants performing activities of daily living, with particular interest for ergonomics applications. This BIDS deposit is a signal-identical conversion of the original Zenodo release, organized into three task phases (phase1, phase2, phase3).",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "hand kinematics"
-    },
-    {
-      "term": "Activities of Daily Living",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000203"
-    },
-    {
-      "term": "Ergonomics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006804"
-    }
-  ],
-  "source_hash": "8aac557dc07b34d10f9b8b0e4ae69655c2a6a988802cba57ee4ea9054d7878bc"
+  "methods_description": "Data were recorded from 30 participants who gave written informed consent, under approval from the Universitat Jaume I research ethics committee. The original release was converted to BIDS with MNE-BIDS without altering the signal values.",
+  "source_hash": "96f23b001860021fa7ead9e1072bd1b9eb9d34034420e1bf32ae06cb0283f017"
 }
