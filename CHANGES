@@ -1,3 +1,12 @@
+1.0.3 2026-12-05
+  - README rewritten. Participant counts reconciled with the source: 30 participants in all; 26 per phase (22 in all three phases, 4 in phase A only, 4 in phases B and C only), as the article and guide state; phases mapped to the source protocol (phase1 = A, phase2 = B, phase3 = C) with task numbers and channel sets; the converted, retained and omitted material is listed (EMG converted; kinematics, product table, application, spreadsheets and guide not included).
+  - The README no longer calls the conversion signal-identical: it states that the source EMG is the authors' processed, maximum-normalised activation envelope, that elementary-task segments are concatenated, and that values were multiplied by 0.001 (all 78 recordings compared with the source).
+  - participants.tsv sex corrected: it had taken the legend labels of the source table for participants 1 and 2 and n/a for the others; it is now decoded from the GENDER code (0 = Male, 1 = Female), 13 + 13 per phase.
+  - EMG sidecars: Manufacturer Biometrics Ltd, model DataLITE (it said Biosemi); SoftwareFilters describe the authors' processing; RecordingType discontinuous; channels.tsv units and cutoffs n/a with a description of the values. DatasetType set to derivative and GeneratedBy describes both processing steps.
+  - README states that the grasp and action codes in events trial_type are n/a for 15,563 of the 15,823 elementary tasks (left unfilled by the conversion) and points to the source task table.
+  - Removed derivatives/neuralreport (an automated quality-control summary added during conversion, not part of the source).
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-05
   - release re-verified against the validator, identifier screen and licence check; no content change.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).

@@ -1,24 +1,25 @@
 {
   "TaskName": "phase3",
-  "Manufacturer": "Biosemi",
+  "Manufacturer": "Biometrics Ltd",
   "PowerLineFrequency": 50,
   "SamplingFrequency": 1000.0,
   "SoftwareFilters": {
-    "MVCNormalization": {
-      "Description": "Amplitude normalized per participant maximum voluntary contraction in source dataset"
+    "AuthorsProcessing": {
+      "Description": "Processing by the data authors before release (source guide and article): 4th-order band-pass 25-500 Hz, full-wave rectification, 4th-order low-pass at 8 Hz, Gaussian smoothing, then division by each participant's maximal value over the 7 MVC records and all tasks (activation as a fraction of that maximum)."
     }
   },
   "RecordingDuration": 525.182,
-  "RecordingType": "continuous",
-  "EMGReference": "Not specified in source metadata",
+  "RecordingType": "discontinuous",
+  "EMGReference": "n/a (not stated in the source)",
   "EMGGround": "n/a",
   "EMGPlacementScheme": "Other",
-  "EMGPlacementSchemeDescription": "Surface EMG electrodes placed on 7 anatomical forearm muscle spots per active arm (SPOT_R1..SPOT_R7 and SPOT_L1..SPOT_L7), Biometrics DataLITE at 1000 Hz, amplitude normalized per participant MVC and scaled by 1e-3 V for BDF representation.",
+  "EMGPlacementSchemeDescription": "Seven surface EMG electrodes (Biometrics LE230) per forearm, at the centre of seven spot areas of the forearm defined with a gridded sleeve (source guide); channels SPOT_R1..SPOT_R7 (right forearm) and SPOT_L1..SPOT_L7 (left forearm).",
   "EEGChannelCount": 0,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 14,
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
-  "TaskDescription": "Phase C (tasks 3xx): bimanual activities of daily living (14 bilateral forearm surface EMG channels SPOT_R1..SPOT_R7 and SPOT_L1..SPOT_L7)."
+  "TaskDescription": "Phase C (tasks 3xx): bimanual activities of daily living (14 bilateral forearm surface EMG channels SPOT_R1..SPOT_R7 and SPOT_L1..SPOT_L7).",
+  "ManufacturersModelName": "DataLITE"
 }

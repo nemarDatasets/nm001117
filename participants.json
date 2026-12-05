@@ -1,6 +1,6 @@
 {
   "sex": {
-    "Description": "Biological sex reported in PARTICIPANT_DATA.xlsx",
+    "Description": "Sex from the GENDER column of the source PARTICIPANT_DATA table (coded 0 = Male, 1 = Female in that table's legend)",
     "Levels": {
       "M": "Male",
       "F": "Female"
@@ -23,7 +23,7 @@
     "Units": "cm"
   },
   "both_experiments": {
-    "Description": "Indicator whether participant completed both experiment blocks (1=yes, 0=no)"
+    "Description": "Source column BOTH_EXPERIMENTS: 1 for the 22 participants who took part in all three phases (A, B and C), 0 otherwise"
   },
   "recordings": {
     "Description": "Number of BIDS EMG phase recordings"

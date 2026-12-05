@@ -1,15 +1,15 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-SPOT_R1	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
-SPOT_R2	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
-SPOT_R3	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
-SPOT_R4	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
-SPOT_R5	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
-SPOT_R6	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
-SPOT_R7	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
-SPOT_L1	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
-SPOT_L2	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
-SPOT_L3	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
-SPOT_L4	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
-SPOT_L5	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
-SPOT_L6	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
-SPOT_L7	EMG	V	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+SPOT_R1	EMG	n/a	n/a	n/a	Processed sEMG activation at spot 1 of the right forearm as a fraction of the participant's maximum (source values 0 to 1.23); stored value = source value x 0.001	1000.0	good	n/a
+SPOT_R2	EMG	n/a	n/a	n/a	Processed sEMG activation at spot 2 of the right forearm as a fraction of the participant's maximum (source values 0 to 1.23); stored value = source value x 0.001	1000.0	good	n/a
+SPOT_R3	EMG	n/a	n/a	n/a	Processed sEMG activation at spot 3 of the right forearm as a fraction of the participant's maximum (source values 0 to 1.23); stored value = source value x 0.001	1000.0	good	n/a
+SPOT_R4	EMG	n/a	n/a	n/a	Processed sEMG activation at spot 4 of the right forearm as a fraction of the participant's maximum (source values 0 to 1.23); stored value = source value x 0.001	1000.0	good	n/a
+SPOT_R5	EMG	n/a	n/a	n/a	Processed sEMG activation at spot 5 of the right forearm as a fraction of the participant's maximum (source values 0 to 1.23); stored value = source value x 0.001	1000.0	good	n/a
+SPOT_R6	EMG	n/a	n/a	n/a	Processed sEMG activation at spot 6 of the right forearm as a fraction of the participant's maximum (source values 0 to 1.23); stored value = source value x 0.001	1000.0	good	n/a
+SPOT_R7	EMG	n/a	n/a	n/a	Processed sEMG activation at spot 7 of the right forearm as a fraction of the participant's maximum (source values 0 to 1.23); stored value = source value x 0.001	1000.0	good	n/a
+SPOT_L1	EMG	n/a	n/a	n/a	Processed sEMG activation at spot 1 of the left forearm as a fraction of the participant's maximum (source values 0 to 1.23); stored value = source value x 0.001	1000.0	good	n/a
+SPOT_L2	EMG	n/a	n/a	n/a	Processed sEMG activation at spot 2 of the left forearm as a fraction of the participant's maximum (source values 0 to 1.23); stored value = source value x 0.001	1000.0	good	n/a
+SPOT_L3	EMG	n/a	n/a	n/a	Processed sEMG activation at spot 3 of the left forearm as a fraction of the participant's maximum (source values 0 to 1.23); stored value = source value x 0.001	1000.0	good	n/a
+SPOT_L4	EMG	n/a	n/a	n/a	Processed sEMG activation at spot 4 of the left forearm as a fraction of the participant's maximum (source values 0 to 1.23); stored value = source value x 0.001	1000.0	good	n/a
+SPOT_L5	EMG	n/a	n/a	n/a	Processed sEMG activation at spot 5 of the left forearm as a fraction of the participant's maximum (source values 0 to 1.23); stored value = source value x 0.001	1000.0	good	n/a
+SPOT_L6	EMG	n/a	n/a	n/a	Processed sEMG activation at spot 6 of the left forearm as a fraction of the participant's maximum (source values 0 to 1.23); stored value = source value x 0.001	1000.0	good	n/a
+SPOT_L7	EMG	n/a	n/a	n/a	Processed sEMG activation at spot 7 of the left forearm as a fraction of the participant's maximum (source values 0 to 1.23); stored value = source value x 0.001	1000.0	good	n/a
