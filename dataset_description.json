@@ -37,5 +37,6 @@
       "DOI": "10.5281/zenodo.14227751"
     }
   ],
-  "HowToAcknowledge": "Please cite the dataset (Roda-Sales et al., Zenodo, https://doi.org/10.5281/zenodo.14227751) and the article (Roda-Sales et al., 2023, Scientific Data, https://doi.org/10.1038/s41597-023-02723-w)."
+  "HowToAcknowledge": "Please cite the dataset (Roda-Sales et al., Zenodo, https://doi.org/10.5281/zenodo.14227751) and the article (Roda-Sales et al., 2023, Scientific Data, https://doi.org/10.1038/s41597-023-02723-w).",
+  "DatasetDOI": "10.82901/nemar.nm001117"
 }
