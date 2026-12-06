@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MOVMUS-UJI Dataset & ERGOMOVMUS: EMG and kinematics data of the hand in activities of daily living with special interest for ergonomics",
-  "description": "This dataset provides processed surface electromyography (sEMG) from the forearms of 30 healthy adults performing activities of daily living, converted to BIDS from the MOVMUS-UJI Zenodo record. It covers three phases: unimanual right-hand grasp tasks and bimanual tasks. Recordings comprise 15,823 elementary tasks, with EMG expressed as an activation envelope normalised to each participant's maximum. Hand kinematics from the source record are not included.",
-  "methods_description": "Surface EMG was recorded with a Biometrics DataLITE system at 1000 Hz using seven electrodes per forearm. Signals were band-pass filtered at 25-500 Hz, rectified, low-pass filtered at 8 Hz, Gaussian smoothed, and normalised to each participant's maximum voluntary contraction. Elementary-task segments were concatenated per participant and phase and written to BDF with one annotation per task.",
+  "description": "Processed forearm surface EMG recorded from 30 healthy adults performing activities of daily living, with a focus on ergonomics. Recordings cover three phases (unimanual right-hand grasps and bimanual tasks) and comprise 15,823 elementary tasks. The data are muscle activation envelopes normalised to each participant's maximum, converted to BIDS from the MOVMUS-UJI Zenodo record. Hand kinematics from the source record are not included.",
+  "methods_description": "Surface EMG was recorded at 1000 Hz with a Biometrics DataLITE system, using seven LE230 electrodes per forearm placed at spot areas defined with a gridded sleeve. The signals were band-pass filtered at 25-500 Hz, rectified, low-pass filtered at 8 Hz, smoothed with a Gaussian window, and normalised to each participant's maximum over maximum voluntary contraction records. Elementary-task segments were concatenated per participant and phase and written to BDF with one annotation per task.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -82,7 +82,7 @@
       "term": "grasping"
     },
     {
-      "term": "forearm muscle activation"
+      "term": "forearm muscles"
     }
   ],
   "related_identifiers": [
@@ -118,8 +118,9 @@
   "formats": [
     ".bdf",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "ff5eb08231a9fdcff14a38f2550993d0bdf2cadbf2d1d18ae54bb077a17bb841"
+  "source_hash": "547ae9047b4ea6308cb22b06213e91452467f66fdda72876d672e56433180421"
 }
