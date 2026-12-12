@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MOVMUS-UJI Dataset & ERGOMOVMUS: EMG and kinematics data of the hand in activities of daily living with special interest for ergonomics",
-  "description": "Processed forearm surface EMG recorded from 30 healthy adults performing activities of daily living, with a focus on ergonomics. Recordings cover three phases (unimanual right-hand grasps and bimanual tasks) and comprise 15,823 elementary tasks. The data are muscle activation envelopes normalised to each participant's maximum, converted to BIDS from the MOVMUS-UJI Zenodo record. Hand kinematics from the source record are not included.",
-  "methods_description": "Surface EMG was recorded at 1000 Hz with a Biometrics DataLITE system, using seven LE230 electrodes per forearm placed at spot areas defined with a gridded sleeve. The signals were band-pass filtered at 25-500 Hz, rectified, low-pass filtered at 8 Hz, smoothed with a Gaussian window, and normalised to each participant's maximum over maximum voluntary contraction records. Elementary-task segments were concatenated per participant and phase and written to BDF with one annotation per task.",
+  "description": "Processed forearm surface EMG recorded from 30 healthy adults performing activities of daily living, converted to BIDS from the MOVMUS-UJI Zenodo record. The recordings cover three phases (unimanual right-hand grasps and bimanual tasks) with 7 or 14 forearm channels, and the signals are expressed as activation envelopes normalised to each participant's maximum. The dataset has 78 recordings and 15,823 elementary tasks, and is intended for ergonomics and hand-function research.",
+  "methods_description": "Surface EMG was recorded with a Biometrics DataLITE system at 1000 Hz, using seven LE230 electrodes per forearm placed with a gridded sleeve. The signal was band-pass filtered at 25-500 Hz, rectified, low-pass filtered at 8 Hz, Gaussian smoothed, and normalised to each participant's maximum across maximum voluntary contraction records and tasks. Elementary-task segments were concatenated per participant and phase and written to BDF with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -76,7 +76,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000203"
     },
     {
-      "term": "ergonomics"
+      "term": "Ergonomics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006804"
     },
     {
       "term": "grasping"
@@ -122,5 +124,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "547ae9047b4ea6308cb22b06213e91452467f66fdda72876d672e56433180421"
+  "source_hash": "81b9dec27fcd6755d8ca0cd7cf2c4d64291917916b8e8bc30b14d6f5a7b54be5"
 }
