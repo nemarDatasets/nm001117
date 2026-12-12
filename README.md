@@ -27,6 +27,12 @@ Each phase therefore has 26 participants, matching the record's description of 2
 
 78 recordings (26 per phase), 15,823 elementary tasks in all (the article's count after removing tasks with missing signal), 12.38 h in total.
 
+
+## Participant count reconciliation (30 entries vs 26 per phase)
+
+- **Why 30 participant entries appear in `participants.tsv`**: The BIDS tree and `participants.tsv` contain 30 distinct participant IDs (`sub-01` through `sub-30`), whereas each of the three experimental phases (`phase1`, `phase2`, `phase3`) has **26 recordings** (78 recordings total).
+- **Aggregate breakdown**: 22 participants completed all 3 phases (`recordings=3`), while 8 participants have partial participation ({1: 4, 2: 4, 3: 22} recordings per participant; `both_experiments=1` for 22 participants and `0` for 8 participants). Thus, the 4 additional entries beyond 26 reflect partial-phase participation across the 30-participant cohort rather than pilots or unmapped exclusions.
+
 ## What the signals are
 
 The source EMG is not raw EMG. According to the guide and the article, the authors recorded surface EMG with a Biometrics DataLITE system at 1000 Hz (seven LE230 electrodes per forearm, at seven spot areas defined with a gridded sleeve), filtered it with a 4th-order 25-500 Hz band-pass, rectified it, low-pass filtered it at 8 Hz, smoothed it with a Gaussian window, and divided it by each participant's maximal value over seven maximum voluntary contraction (MVC) records and all tasks. The values are therefore an activation envelope expressed as a fraction of that maximum (0 to 1.23 in the files). The guide gives 1000 Hz as the sEMG rate; the arrays have ten EMG samples per kinematic sample (15,816 of the 15,823 elementary tasks; the rest differ by rounding) (kinematics at 100 Hz), so they are taken as 1000 Hz here. (The article also mentions resampling to 100 Hz to match the kinematics; the EMG arrays in the record are not at 100 Hz.)

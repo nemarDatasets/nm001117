@@ -1,3 +1,6 @@
+1.0.2 2026-12-12
+  - Added aggregate participant count reconciliation (30 BIDS participant entries vs 26 recordings per phase) in README.
+
 1.0.3 2026-12-05
   - README rewritten. Participant counts reconciled with the source: 30 participants in all; 26 per phase (22 in all three phases, 4 in phase A only, 4 in phases B and C only), as the article and guide state; phases mapped to the source protocol (phase1 = A, phase2 = B, phase3 = C) with task numbers and channel sets; the converted, retained and omitted material is listed (EMG converted; kinematics, product table, application, spreadsheets and guide not included).
   - The README no longer calls the conversion signal-identical: it states that the source EMG is the authors' processed, maximum-normalised activation envelope, that elementary-task segments are concatenated, and that values were multiplied by 0.001 (all 78 recordings compared with the source).
